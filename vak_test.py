@@ -3084,7 +3084,7 @@ else:
 st.markdown(f"""
 <div class="ziyad-footer-wrap">
     <div class="ziyad-footer-copy">جميع الحقوق محفوظة لمنصة الأستاذ زياد الذكية © {datetime.now().year}</div>
-    <div class="ziyad-footer-copy">جميع الحقوق محفوظة لمنصة الأستاذ زياد الذكية © {datetime.now().year}</div>
+    <div class="ziyad-footer-copy">تصميم وتطوير. أ زياد حمود العمري جميع الحقوق محفوظة لمنصة الأستاذ زياد الذكية © {datetime.now().year}</div>
     <div class="ziyad-footer-cards">
         <a href="https://zi-edu.streamlit.app" target="_blank" rel="noopener noreferrer" class="ziyad-footer-btn">
             🎓 منصة زياد الذكية
